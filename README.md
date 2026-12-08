@@ -2,11 +2,11 @@
 
 **A Chrome extension to find and fix common form problems.**
 
-![Screenshot of Form troubleshooter extension popup, running on form-problems.glitch.me page, Recommendations tab selected](https://user-images.githubusercontent.com/205226/128688470-2d7482fe-6251-46ff-af27-c4f601d431e0.png)
+![Screenshot of Form troubleshooter extension popup, running on a test form page, Recommendations tab selected](https://user-images.githubusercontent.com/205226/128688470-2d7482fe-6251-46ff-af27-c4f601d431e0.png)
 
-![Screenshot of Form troubleshooter extension popup, running on form-problems.glitch.me page, Common mistakes tab selected](https://user-images.githubusercontent.com/205226/128693291-9fcf8397-c1b7-4fb6-9731-9750d8598915.png)
+![Screenshot of Form troubleshooter extension popup, running on a test form page, Common mistakes tab selected](https://user-images.githubusercontent.com/205226/128693291-9fcf8397-c1b7-4fb6-9731-9750d8598915.png)
 
-![Screenshot of Form troubleshooter extension popup, running on form-problems.glitch.me page, Form details tab selected](https://user-images.githubusercontent.com/205226/128688891-20c02f65-f35f-48f5-af99-15b822ea2510.png)
+![Screenshot of Form troubleshooter extension popup, running on a test form page, Form details tab selected](https://user-images.githubusercontent.com/205226/128688891-20c02f65-f35f-48f5-af99-15b822ea2510.png)
 
 ## Installation
 
@@ -51,8 +51,6 @@ The extension popup has three sections:
 - **Form details**
 
 **Save as HTML** saves the report as a local HTML file.
-
-You can try out the extension on the test page [form-problems.glitch.me](https://form-problems.glitch.me).
 
 ## Development
 
